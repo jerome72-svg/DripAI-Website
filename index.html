@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DripAI – Official Website</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      color: white;
+      background: linear-gradient(135deg, #ec4899, #a855f7, #f472b6, #9333ea);
+      background-size: 400% 400%;
+      animation: gradientShift 15s ease infinite;
+      scroll-behavior: smooth;
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    header {
+      padding: 1.5rem 3rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(0,0,0,0.25);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      backdrop-filter: blur(6px);
+    }
+
+    header h1 {
+      font-size: 1.8rem;
+      font-weight: 700;
+    }
+
+    nav a {
+      margin-left: 2rem;
+      text-decoration: none;
+      color: white;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffe066;
+    }
+
+    section {
+      padding: 5rem 2rem;
+      text-align: center;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1.2rem;
+    }
+
+    p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      opacity: 0.95;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin-top: 3rem;
+    }
+
+    .feature-card {
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 16px;
+      padding: 2rem;
+      transition: transform 0.3s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-6px);
+    }
+
+    footer {
+      background: rgba(0,0,0,0.3);
+      padding: 2rem;
+      text-align: center;
+      font-size: 0.95rem;
+    }
+
+    footer a {
+      color: #ffe066;
+      margin: 0 0.5rem;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>DripAI</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#features">Features</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <h2>Welcome to DripAI</h2>
+    <p>The AI-powered app that reveals how attractive you are—through the world’s eyes.  
+    DripAI uses real human-trained data to give you an accurate attractiveness score in one click.</p>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>DripAI is built on the idea that everyone wonders how others see them.  
+    With advanced AI trained by millions of real human ratings, DripAI gives you a reliable attractiveness score—fast, fun, and insightful.</p>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features">
+    <h2>Why Choose DripAI?</h2>
+    <div class="features">
+      <div class="feature-card">
+        <h3>✨ Human-Trained AI</h3>
+        <p>Our AI is trained with millions of real human inputs, so it reflects what people truly think—not random algorithms.</p>
+      </div>
+      <div class="feature-card">
+        <h3>⚡ Instant Feedback</h3>
+        <p>Upload your picture or scan your face and get your attractiveness score in seconds.</p>
+      </div>
+      <div class="feature-card">
+        <h3>📊 Real Insights</h3>
+        <p>Know where you stand out and what people notice most—powered by data, not guesswork.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Have questions about DripAI? Reach out to us:</p>
+    <p>Email: <a href="mailto:support@dripai.com">support@dripai.com</a></p>
+    <p>Follow us: 
+      <a href="https://instagram.com/yourhandle" target="_blank">Instagram</a> | 
+      <a href="https://twitter.com/yourhandle" target="_blank">Twitter</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 DripAI. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
